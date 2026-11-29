@@ -1,6 +1,10 @@
 # Toddler-Safe Name Puzzle
 
+[![Open in 3D Viewer](https://img.shields.io/badge/3D_Viewer-OpenSCAD_WASM-blue?logo=openscad)](https://hugojacob.github.io/openscad-viewer/?repo=hugojacob/name_puzzle&file=name_puzzle.scad)
+
 A parametric OpenSCAD single-line name puzzle designed with rounded, smooth edges for toddlers and sized to fit in one piece on a standard 22 cm (`220 × 220 mm`) 3D printer bed.
+
+**[Interact, Type Any Name & Download STL in 3D (Browser WebAssembly)](https://hugojacob.github.io/openscad-viewer/?repo=hugojacob/name_puzzle&file=name_puzzle.scad)**
 
 ![Assembly Preview](preview_assembly.png)
 ![Board Preview](preview_board.png)
